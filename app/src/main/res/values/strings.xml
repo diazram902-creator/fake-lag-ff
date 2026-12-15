@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Fake Lag Pro</string>
+    <string name="brand_spartan_title">HACK SPARTAN XMX</string>
+    <string name="vpn_service_name">Fake Lag Pro VPN Local</string>
+    <string name="notif_channel_bubble_name">Burbuja Flotante Spartan</string>
+    <string name="notif_channel_bubble_desc">Mantiene activa la burbuja flotante sobre juegos y aplicaciones</string>
+    <string name="notif_channel_vpn_name">Motor Fake Lag VPN</string>
+    <string name="notif_channel_vpn_desc">Simulación local de latencia y conectividad en este dispositivo</string>
+    <string name="action_stop_lag">DETENER LAG</string>
+    <string name="action_close_bubble">CERRAR BURBUJA</string>
+</resources>

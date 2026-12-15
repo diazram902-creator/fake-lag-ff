@@ -1,0 +1,6 @@
+{
+  "name": "Fake Lag Pro",
+  "description": "HACK SPARTAN XMX - Herramienta gaming profesional de simulación local de latencia y control flotante mediante VPN local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
